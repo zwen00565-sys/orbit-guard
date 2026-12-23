@@ -1,0 +1,16 @@
+# Build outputs
+target/
+dist/
+node_modules/
+.pnpm-store/
+
+# Local secrets & disposable testnet keypairs (NEVER commit private keys)
+.env
+.env.*
+!.env.example
+.testnet-keys/
+*.secret
+
+# OS / editor noise
+.DS_Store
+*.log

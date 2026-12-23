@@ -1,0 +1,52 @@
+{
+  "executedAt": "2026-12-23T04:54:44.517Z",
+  "network": "testnet",
+  "contractId": "CAHG7X7T6L4LPVY2LLJO7GSLQ5RCI56TDS2Z5PO3DAQMPR5SKZDJMSQV",
+  "contractExplorerUrl": "https://stellar.expert/explorer/testnet/contract/CAHG7X7T6L4LPVY2LLJO7GSLQ5RCI56TDS2Z5PO3DAQMPR5SKZDJMSQV",
+  "checks": {
+    "happyPathX402": {
+      "passed": true,
+      "initialHttpStatus": 402,
+      "finalHttpStatus": 200,
+      "amountXlm": "0.5",
+      "invoiceId": "db37ec92dddf242a1e7a3e0da002949525e3c4d92d86b177e720fa93a925fc6e",
+      "txHash": "96c5fbdee9b970a14d6359727db7b27234304fcb8054bc34f7fc12f54a52f7b3",
+      "ledger": 6395606,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/96c5fbdee9b970a14d6359727db7b27234304fcb8054bc34f7fc12f54a52f7b3",
+      "signal": "RANGE_ACCUMULATION"
+    },
+    "perTxCapBlocked": {
+      "passed": true,
+      "attemptedAmountXlm": "1.5",
+      "error": "ExceedsPerTxCap (#10)",
+      "errorCode": 10
+    },
+    "replayBlocked": {
+      "passed": true,
+      "replayedInvoiceId": "db37ec92dddf242a1e7a3e0da002949525e3c4d92d86b177e720fa93a925fc6e",
+      "error": "InvoiceAlreadyPaid (#12)",
+      "errorCode": 12
+    },
+    "emergencyPause": {
+      "passed": true,
+      "pauseTxHash": "9efb77c118ba3fd27bae591d2f6de44d77c366b5dfa8d2252b3462bd7b1e532c",
+      "pauseLedger": 6395608,
+      "pauseExplorerUrl": "https://stellar.expert/explorer/testnet/tx/9efb77c118ba3fd27bae591d2f6de44d77c366b5dfa8d2252b3462bd7b1e532c",
+      "blockedError": "VaultPaused (#3)",
+      "blockedErrorCode": 3,
+      "resumeTxHash": "45e8aee58e38dc569579ea2f0e37aac10b181a695268f7cca1d5b588debefe50",
+      "resumeLedger": 6395609,
+      "resumeExplorerUrl": "https://stellar.expert/explorer/testnet/tx/45e8aee58e38dc569579ea2f0e37aac10b181a695268f7cca1d5b588debefe50"
+    }
+  },
+  "finalOnChainState": {
+    "vaultBalanceStroops": "195000000",
+    "vaultBalanceXlm": "19.5",
+    "totalPaidStroops": "5000000",
+    "totalPaidXlm": "0.5",
+    "paymentCount": 1,
+    "paused": false,
+    "remainingBudgetStroops": "7000000",
+    "remainingBudgetXlm": "0.7"
+  }
+}

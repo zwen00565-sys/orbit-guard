@@ -1,0 +1,55 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "protocolVersion": 30,
+  "rpcUrl": "https://soroban-rpc.testnet.stellar.gateway.fm",
+  "contractId": "CAHG7X7T6L4LPVY2LLJO7GSLQ5RCI56TDS2Z5PO3DAQMPR5SKZDJMSQV",
+  "contractExplorerUrl": "https://stellar.expert/explorer/testnet/contract/CAHG7X7T6L4LPVY2LLJO7GSLQ5RCI56TDS2Z5PO3DAQMPR5SKZDJMSQV",
+  "nativeTokenSac": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "deployedAt": "2026-12-23T04:54:44.198Z",
+  "accounts": {
+    "owner": "GCUASOV4G26YGJ36VK7RLBMO4B25DU3NBGVFSTQ2KFQWDJS7ORSGEXTO",
+    "agent": "GAIYEVGUML7MUFI46JY5EJ32UBVC54DYXXIEQDZHKMY5ADDUD2NY6U7Z",
+    "merchant": "GD4H3JABRZW7EZYTQARWNUOZATAHOGHUKZWL6IIGXSYYF5ZQZ2J2TIXX"
+  },
+  "policy": {
+    "perTxCapStroops": "5000000",
+    "perTxCapXlm": "0.5",
+    "windowCapStroops": "12000000",
+    "windowCapXlm": "1.2",
+    "windowLedgers": 17280,
+    "expiresAtLedger": 6895604,
+    "allowedMerchants": [
+      "GD4H3JABRZW7EZYTQARWNUOZATAHOGHUKZWL6IIGXSYYF5ZQZ2J2TIXX"
+    ]
+  },
+  "transactions": {
+    "fundAgent": null,
+    "fundMerchant": null,
+    "uploadWasm": {
+      "txHash": "806d02dc10de3425543feb96ffb525e2a022f475efae84ba32a598ae02ae70d1",
+      "ledger": 6395601,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/806d02dc10de3425543feb96ffb525e2a022f475efae84ba32a598ae02ae70d1"
+    },
+    "createContract": {
+      "txHash": "f1e8c384eb512f4094f4771fced352ef4db233c55b4b7a37e6d41f907789e24b",
+      "ledger": 6395602,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/f1e8c384eb512f4094f4771fced352ef4db233c55b4b7a37e6d41f907789e24b"
+    },
+    "initialize": {
+      "txHash": "dcf18ad42feadcd1ca90eb77942bf3980c4a20c8bbef2175a93eb5b47e63a7be",
+      "ledger": 6395603,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/dcf18ad42feadcd1ca90eb77942bf3980c4a20c8bbef2175a93eb5b47e63a7be"
+    },
+    "deposit": {
+      "txHash": "cfee52ea3843f30c9c6a7e7e327918527ed098aa50d7d887d0efd2033ef1eb75",
+      "ledger": 6395604,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/cfee52ea3843f30c9c6a7e7e327918527ed098aa50d7d887d0efd2033ef1eb75"
+    },
+    "registerAgent": {
+      "txHash": "f75a1dc84c0fe5de4be993d2558131f6dbafa87ee64fdbb9b4a84a208b8b9de0",
+      "ledger": 6395605,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/f75a1dc84c0fe5de4be993d2558131f6dbafa87ee64fdbb9b4a84a208b8b9de0"
+    }
+  }
+}

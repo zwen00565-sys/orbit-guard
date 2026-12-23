@@ -1,0 +1,18 @@
+{
+  "name": "orbit-guard-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:contract": "STELLAR_CLI_VERSION=30.1.0 cargo build --release --target wasm32v1-none -p orbit-guard && cargo run --offline --manifest-path tools/shake-wasm/Cargo.toml -- target/wasm32v1-none/release/orbit_guard.wasm target/wasm32v1-none/release/orbit_guard.shaken.wasm && mv target/wasm32v1-none/release/orbit_guard.shaken.wasm target/wasm32v1-none/release/orbit_guard.wasm",
+    "test": "pnpm -r test",
+    "build": "pnpm --filter @orbit-guard/web build",
+    "gateway": "node apps/x402-gateway/src/server.mjs",
+    "keys": "node scripts/generate-testnet-keys.mjs",
+    "deploy:testnet": "node scripts/deploy-testnet.mjs",
+    "demo:testnet": "node scripts/run-live-x402-demo.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
